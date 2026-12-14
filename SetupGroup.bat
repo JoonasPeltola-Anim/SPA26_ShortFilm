@@ -73,6 +73,9 @@ git remote get-url origin >nul 2>&1 && (
     git config remote.origin.promisor true
     git config remote.origin.partialclonefilter blob:none
 )
+rem After a pull, git normally prints how many lines changed in each file.
+rem To count them it must download every changed file, other groups' too.
+git config merge.stat false
 
 rem Git reports success even when it had to leave folders behind (files you
 rem changed or added there, or files another program has open). Check.
