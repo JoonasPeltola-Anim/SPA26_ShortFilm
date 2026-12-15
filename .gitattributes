@@ -3,3 +3,6 @@
 
 # Batch files must keep Windows line endings
 *.bat text eol=crlf
+
+# Mac scripts must keep Mac line endings
+*.command text eol=lf
