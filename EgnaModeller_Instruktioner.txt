@@ -1,5 +1,5 @@
-EGNA MODELLER I PROJEKTET (MAYA OCH BLENDER)
-============================================
+EGNA MODELLER I PROJEKTET (MAYA)
+================================
 
 Vill du göra egna modeller, till exempel en ruin, en julgran eller en
 tomteluva till Lumo? Det går bra! Men projektet ligger på GitHub utan
