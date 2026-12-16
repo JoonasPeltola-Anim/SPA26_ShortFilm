@@ -1,0 +1,114 @@
+﻿VISA BARA DIN GRUPPS MAPP (MAC)
+===============================
+
+Projektet har en mapp för varje grupp. Det här gör att din dator bara visar
+och laddar ner DIN EGEN GRUPPS MAPP. De andra gruppernas arbete finns kvar på
+GitHub. Du tar inte bort något för någon annan.
+
+Du behöver bara göra det här EN GÅNG.
+
+
+INNAN DU BÖRJAR
+---------------
+
+  - Stäng Unreal Engine (Unreal Editor > Quit, eller Cmd+Q).
+  - Se till att du har pullat den senaste versionen av projektet
+    (GitHub Desktop: "Fetch origin", sedan "Pull origin").
+  - Ha koll på ditt gruppnummer, till exempel 3.
+
+
+STEG 1: HITTA FILEN
+-------------------
+
+  1. Öppna projektmappen i Finder. Det är mappen där
+     SPA26_ShortFilm.uproject ligger.
+  2. Leta upp filen SetupGroup.command i samma mapp.
+
+
+STEG 2: KÖR DEN
+---------------
+
+  1. Dubbelklicka på SetupGroup.command. Ett Terminal-fönster öppnas.
+  2. Skriv ditt gruppnummer och tryck på Retur.
+  3. Vänta tills det står "You're set up as Group ...".
+  4. Tryck på Retur för att stänga fönstret.
+
+Klart! Öppna Unreal igen. Nu ska du bara se din egen grupps mapp i
+Content/02_StudentWork.
+
+
+OM DEN STÄLLER EN FRÅGA
+-----------------------
+
+"Delete the other groups' folders from this computer? (Y/N)"
+
+Det betyder att några av de andra gruppernas mappar inte gick att dölja,
+oftast för att du av misstag har öppnat eller sparat något i dem.
+
+Titta på listan med filer som visas. Är någon av dem ditt eget arbete?
+
+  - Nej: skriv Y och tryck på Retur.
+  - Ja:  skriv N, flytta ditt arbete till din egen grupps mapp och kör
+         SetupGroup.command igen.
+
+
+OM NÅGOT GÅR FEL
+----------------
+
+"SetupGroup.command can't be opened" eller "Permission denied"
+    Öppna Terminal (Cmd+Mellanslag, skriv Terminal, tryck på Retur).
+    Skriv cd och ett mellanslag, dra in projektmappen i Terminal-fönstret
+    och tryck på Retur. Skriv sedan det här och tryck på Retur:
+
+        bash SetupGroup.command
+
+Ett fönster vill installera "Command Line Developer Tools"
+    Klicka på "Install" och vänta tills det är klart (det kan ta några
+    minuter). Kör sedan SetupGroup.command igen.
+
+"Unreal Editor is running"
+    Spara ditt arbete, stäng Unreal och kör den igen.
+
+"There is no folder for Group ..."
+    Du skrev fel nummer. Den visar vilka grupper som finns. Kör den igen.
+
+"Could not delete ..."
+    Ett annat program har filer öppna i mappen. Stäng Unreal, Dropbox och
+    Finder-fönster som visar projektmappen, eller starta om datorn. Kör
+    sedan SetupGroup.command igen.
+
+GitHub Desktop visar massor av borttagna filer från andra grupper
+    COMMITTA INTE! Högerklicka på listan och välj "Discard All Changes",
+    och kör sedan SetupGroup.command igen. Fråga din lärare om det händer
+    igen.
+
+
+OM SKRIPTET INTE FUNGERAR ALLS
+------------------------------
+
+Gör så här för hand i värsta fall:
+
+  1. Stäng Unreal.
+  2. Kolla att inget av ditt eget arbete ligger i en annan grupps mapp.
+  3. Ta bort de andra gruppernas mappar i Finder (flytta till papperskorgen),
+     men BEHÅLL DIN EGEN, på de här platserna (där de finns):
+         Content/02_StudentWork/
+         Content/__ExternalActors__/02_StudentWork/
+         Content/__ExternalObjects__/02_StudentWork/
+  4. Kör SetupGroup.command igen med ditt gruppnummer.
+  5. Om GitHub Desktop sedan visar massor av borttagna filer: COMMITTA INTE.
+     Välj "Discard All Changes" och fråga din lärare.
+
+
+VILL DU SE ALLA GRUPPER IGEN?
+-----------------------------
+
+Kör SetupGroup.command och skriv FULL i stället för ett gruppnummer.
+
+
+BRA ATT VETA
+------------
+
+  - Spara och committa bara arbete i din egen grupps mapp.
+  - Använd inte assets från andra gruppers mappar i din level. De finns inte
+    hos dig.
